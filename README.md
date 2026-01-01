@@ -7,18 +7,15 @@
 <h3 align="center">🚀 A Full-Stack Developer (.NET & Angular) from Giza, Egypt</h3>
 
 
-###
 
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/snake.svg" alt="Snake animation" />
-
-###
 - 🔭 I’m currently working on **I am a passionate Full-Stack Developer with a strong focus on Backend Development using .NET and building secure, scalable RESTful APIs. degree a Professional Diploma in Information Technology and Engineering (DITE) at the Faculty of Computer and Information Sciences, Ain Shams University**
 
 - 👨‍💻 All of my projects are available at [my-portfolio](https://my-portfolio-eight-lovat-94.vercel.app/)
 
-- 📫 How to reach me **mohamedfathimk9719@gmail.com**
+- 📫 How to reach me:  
+  📧 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohamedfathimk9719@gmail.com" target="_blank">
+  mohamedfathimk9719@gmail.com
+  </a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
